@@ -4,6 +4,6 @@ using namespace std;
 
 int main()
 {
-    cout << "Hello NeoNa Bank" << endl;
+    cout << "welcome in NeoNa Bank" << endl;
     return 0;
 }
