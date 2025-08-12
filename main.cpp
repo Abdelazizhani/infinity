@@ -8,7 +8,7 @@ void clearPage()
 }
 int main()
 {
-    cout << "welcome to NeoVa Bank" << endl;
+    cout << "welcome toooooooooo NeoVa Bank" << endl;
     this_thread::sleep_for(chrono::seconds(3));
     clearPage();
     return 0;
