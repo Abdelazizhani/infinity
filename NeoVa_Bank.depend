@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1754978679 source:c:\users\leoni\onedrive\documents\neova_bank\main.cpp
+	<iostream>
+	<chrono>
+	<thread>
+
