@@ -8,7 +8,7 @@ void clearPage()
 }
 int main()
 {
-    cout << "Abdelaziz Hany" << endl;
+    cout << "cout" << endl;
     this_thread::sleep_for(chrono::seconds(3));
     clearPage();
     return 0;
