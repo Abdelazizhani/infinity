@@ -1,9 +1,7 @@
 #include <iostream>
-#include<chrono>
-#include<thread>
 using namespace std;
 int main()
 {
-    cout <<"Hello world";
+    cout <<"Abdelaziz Hany";
     return 0;
 }
