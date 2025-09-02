@@ -2,6 +2,6 @@
 using namespace std;
 int main()
 {
-    cout <<"Abdelaziz Hany";
+    cout <<"Abdelaziz";
     return 0;
 }
