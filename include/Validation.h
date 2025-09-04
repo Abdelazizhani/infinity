@@ -1,0 +1,23 @@
+#ifndef VALIDATION_H
+#define VALIDATION_H
+#include <iostream>
+#include <string>
+using namespace std ;
+class Validation
+{
+public:
+    static bool isValidName(string name)
+    {
+        for(char c : name)
+        {
+            if(!isalpha(c)) return false ;
+        }
+        return name.size()>=5 && name.size()<=20;
+    }
+    static bool isValidPassword(string password)
+    {
+        return password.size() >=8 && password.size()<=20;
+    }
+};
+
+#endif // VALIDATION_H

@@ -4,3 +4,11 @@
 	<chrono>
 	<thread>
 
+1756977249 source:c:\users\leoni\infinity_bank\main.cpp
+	<iostream>
+	<string>
+	"validation.h"
+
+1756977249 c:\users\leoni\infinity_bank\validation.h
+	<string>
+
