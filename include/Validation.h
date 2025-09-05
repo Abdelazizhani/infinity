@@ -18,6 +18,18 @@ public:
     {
         return password.size() >=8 && password.size()<=20;
     }
+    static bool isValidBalance(double balance)
+    {
+        return balance >= 1500;
+    }
+    static bool isValiddeposit(double amount)
+    {
+        return amount > 0 ;
+    }
+    static bool isValidWithDrawAndTransfer(double amount, double balance)
+    {
+        return amount > 0 && amount <= balance ;
+    }
 };
 
 #endif // VALIDATION_H

@@ -8,7 +8,7 @@ class Person
 {
 protected :
     int id ;
-    string name , password ;
+    string name, password ;
 public :
     person()
     {
@@ -25,8 +25,9 @@ public :
     void setName(string name)
     {
         if(Validation::isValidName(name))
-        this->name = name ;
-        else{
+            this->name = name ;
+        else
+        {
             string Name ;
             while(true)
             {
@@ -46,8 +47,9 @@ public :
     void setPassword(string password)
     {
         if(Validation::isValidPassword(password))
-        this->password = password ;
-        else {
+            this->password = password ;
+        else
+        {
             string Password ;
             while(true)
             {
