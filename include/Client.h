@@ -8,7 +8,6 @@ class Client : public Person
 {
 private:
     double balance;
-
 public:
     Client()
     {
@@ -40,7 +39,7 @@ public:
 
     void deposit(double amount)
     {
-        if(Validation::isValiddeposit(amount))
+        if(Validation::isValidDeposit(amount))
             balance += amount;
         else cout <<"Invalid transaction, amount must be greater than zero.\n";
     }

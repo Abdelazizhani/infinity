@@ -22,7 +22,7 @@ public:
     {
         return balance >= 1500;
     }
-    static bool isValiddeposit(double amount)
+    static bool isValidDeposit(double amount)
     {
         return amount > 0 ;
     }
@@ -32,7 +32,7 @@ public:
     }
     static bool isValidSalary(double salary)
     {
-        return salary >=5000.0 ;
+        return salary >=5000 ;
     }
 };
 
