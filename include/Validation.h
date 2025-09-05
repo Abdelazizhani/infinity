@@ -30,6 +30,10 @@ public:
     {
         return amount > 0 && amount <= balance ;
     }
+    static bool isValidSalary(double salary)
+    {
+        return salary >=5000.0 ;
+    }
 };
 
 #endif // VALIDATION_H

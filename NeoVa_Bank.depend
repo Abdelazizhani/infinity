@@ -12,3 +12,28 @@
 1756977249 c:\users\leoni\infinity_bank\validation.h
 	<string>
 
+1757071191 source:d:\marwan project\marwan project\main.cpp
+	<iostream>
+	<Client.h>
+	<Emp.h>
+
+1757070213 d:\marwan project\marwan project\include\client.h
+	"Person.h"
+	<Validation.h>
+	<iostream>
+
+1757070213 d:\marwan project\marwan project\include\person.h
+	<iostream>
+	<Validation.h>
+	<string>
+
+1757070321 d:\marwan project\marwan project\include\validation.h
+	<iostream>
+	<string>
+
+1757070938 d:\marwan project\marwan project\include\emp.h
+	<iostream>
+	<string>
+	<Person.h>
+	<Validation.h>
+
