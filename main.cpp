@@ -1,8 +1,8 @@
-#include <iostream>
-using namespace std;
-int main()
-{
+#ifndef ADMIN_H
+#define ADMIN_H
+#include <Validation.h>
+#include "Employee.h"
 
-
-    return 0;
-}
+class Admin : public Employee {
+};
+#endif // ADMIN_H
