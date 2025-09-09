@@ -4,10 +4,10 @@
 	<chrono>
 	<thread>
 
-1756977249 source:c:\users\leoni\infinity_bank\main.cpp
+1757438843 source:c:\users\leoni\infinity_bank\main.cpp
 	<iostream>
-	<string>
-	"validation.h"
+	<UserInput.h>
+	<Client.h>
 
 1756977249 c:\users\leoni\infinity_bank\validation.h
 	<string>
@@ -35,5 +35,23 @@
 	<iostream>
 	<string>
 	<Person.h>
+	<Validation.h>
+
+1757437897 c:\users\leoni\infinity_bank\include\client.h
+	"Person.h"
+	<Validation.h>
+	<iostream>
+
+1757438843 c:\users\leoni\infinity_bank\include\person.h
+	<iostream>
+	<Validation.h>
+	<string>
+
+1757438219 c:\users\leoni\infinity_bank\include\validation.h
+	<iostream>
+	<string>
+
+1757438401 c:\users\leoni\infinity_bank\include\userinput.h
+	<iostream>
 	<Validation.h>
 

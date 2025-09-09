@@ -15,21 +15,7 @@ public :
     }
     void setSalary(double salary)
     {
-        if(Validation::isValidSalary(salary))
-            this->salary = salary ;
-        else
-        {
-            double Salary ;
-            while(true)
-            {
-                cin >> Salary ;
-                if(Validation::isValidSalarye(Salary))
-                {
-                    this->salary = Salary;
-                    break;
-                }
-            }
-        }
+        this->salary = salary ;
     }
     double getSalary()
     {

@@ -10,7 +10,7 @@ protected :
     int id ;
     string name, password ;
 public :
-    person()
+    Person()
     {
         id = 0 ;
     }
@@ -24,21 +24,7 @@ public :
     }
     void setName(string name)
     {
-        if(Validation::isValidName(name))
-            this->name = name ;
-        else
-        {
-            string Name ;
-            while(true)
-            {
-                cin >> Name ;
-                if(Validation::isValidName(Name))
-                {
-                    this->name = Name;
-                    break;
-                }
-            }
-        }
+        this->name = name ;
     }
     string getName()
     {
@@ -46,21 +32,7 @@ public :
     }
     void setPassword(string password)
     {
-        if(Validation::isValidPassword(password))
-            this->password = password ;
-        else
-        {
-            string Password ;
-            while(true)
-            {
-                cin >> Password ;
-                if(Validation::isValidPassword(Password))
-                {
-                    this->password = Password ;
-                    break;
-                }
-            }
-        }
+        this->password = password ;
     }
     string getPassword()
     {

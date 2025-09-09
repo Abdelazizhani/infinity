@@ -15,35 +15,18 @@ public:
     }
     void setBalance(double balance)
     {
-        if(Validation::isValidBalance(balance))
-            this->balance = balance ;
-        else
-        {
-            double Balance ;
-            while(true)
-            {
-                cin >> Balance ;
-                if(Validation::isValidBalance(Balance))
-                {
-                    this->balance = Balance;
-                    break;
-                }
-            }
-        }
+        this->balance = balance ;
     }
-
     double getBalance()
     {
         return this->balance;
     }
-
     void deposit(double amount)
     {
         if(Validation::isValidDeposit(amount))
             balance += amount;
         else cout <<"Invalid transaction, amount must be greater than zero.\n";
     }
-
     void withdraw(double amount)
     {
         if(Validation::isValidWithDrawAndTransfer(amount, this->balance))
