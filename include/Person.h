@@ -14,6 +14,12 @@ public :
     {
         id = 0 ;
     }
+    Person(int id , string name , string password)
+    {
+        this->id = id ;
+        this->name = name ;
+        this->password = password ;
+    }
     void setID(int id)
     {
         this->id = id ;

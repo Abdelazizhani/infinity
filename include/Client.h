@@ -13,6 +13,10 @@ public:
     {
         balance = 1500;
     }
+    Client(int id, string name, string password, double balance) : Person(id, name, password)
+    {
+        this->balance = balance ;
+    }
     void setBalance(double balance)
     {
         this->balance = balance ;

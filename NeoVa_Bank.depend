@@ -4,9 +4,12 @@
 	<chrono>
 	<thread>
 
-1757438843 source:c:\users\leoni\infinity_bank\main.cpp
+1758026397 source:c:\users\leoni\infinity_bank\main.cpp
 	<iostream>
 	<UserInput.h>
+	<FilesHelper.h>
+	<fstream>
+	<Employee.h>
 	<Client.h>
 
 1756977249 c:\users\leoni\infinity_bank\validation.h
@@ -37,12 +40,12 @@
 	<Person.h>
 	<Validation.h>
 
-1757437897 c:\users\leoni\infinity_bank\include\client.h
+1757444406 c:\users\leoni\infinity_bank\include\client.h
 	"Person.h"
 	<Validation.h>
 	<iostream>
 
-1757438843 c:\users\leoni\infinity_bank\include\person.h
+1757444406 c:\users\leoni\infinity_bank\include\person.h
 	<iostream>
 	<Validation.h>
 	<string>
@@ -54,4 +57,34 @@
 1757438401 c:\users\leoni\infinity_bank\include\userinput.h
 	<iostream>
 	<Validation.h>
+
+1758024657 c:\users\leoni\infinity_bank\include\fileshelper.h
+	<iostream>
+	<string>
+	<Parser.h>
+	<Client.h>
+	<fstream>
+
+1758020180 c:\users\leoni\infinity_bank\include\parser.h
+	<iostream>
+	<Client.h>
+	<string>
+	<sstream>
+	<vector>
+
+1758027381 c:\users\leoni\infinity_bank\include\employee.h
+	<iostream>
+	<Validation.h>
+	<Person.h>
+	<Client.h>
+	<FileManager.h>
+
+1757786556 c:\users\leoni\infinity_bank\include\filemanager.h
+	<iostream>
+	<DataSourceInterface.h>
+	<FilesHelper.h>
+	<Client.h>
+
+1757788266 c:\users\leoni\infinity_bank\include\datasourceinterface.h
+	<iostream>
 
