@@ -1,0 +1,5 @@
+﻿  infinity.cpp
+C:\Users\leoni\source\repos\infinity\infinity\Admin.h(6,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'infinity.cpp')
+  
+  infinity.vcxproj -> C:\Users\leoni\source\repos\infinity\x64\Debug\infinity.exe
